@@ -1,6 +1,6 @@
-# Contributing to Ilham Store
+# Contributing to Q-byte
 
-Thank you for considering contributing to **Ilham Store** 
+Thank you for considering contributing to **Q-byte** 
 We welcome contributions from everyone whether it's fixing a bug, adding a new feature or improving the design.
 
 ---
